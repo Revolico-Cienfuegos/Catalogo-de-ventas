@@ -44,8 +44,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Transfer-automatico-55usd.jpg",
-    "precio_original": "55",
-    "fecha_rebaja": "2026-10-18",
     "fecha_agregado": "2026-10-01"
   },
   {
@@ -135,9 +133,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
-    "imagen": "imagenes/Inversor-corriente-160usd.jpg",
-    "precio_original": "140",
-    "fecha_rebaja": "2026-10-19"
+    "imagen": "imagenes/Inversor-corriente-160usd.jpg"
   },
   {
     "id": "p_1783047515435",
@@ -233,9 +229,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": true,
-    "imagen": "imagenes/Cable-carga-20usd.jpg",
-    "precio_original": "18",
-    "fecha_rebaja": "2026-10-21"
+    "imagen": "imagenes/Cable-carga-20usd.jpg"
   },
   {
     "id": "p_1783048674424",
@@ -262,8 +256,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Powerbank-Cargador-26usd.jpg",
-    "precio_original": "26",
-    "fecha_rebaja": "2026-10-26",
     "fecha_agregado": "2026-10-17"
   },
   {
@@ -285,9 +277,10 @@
     "precio": "40",
     "moneda": "USD",
     "descripcion": "✅ Carga rápida 66W\n✅ Cables integrados iPhone y tipo C\n✅ 1 puerto de salida USB, 1 puerto de salida Tipo C\n✅ Puerto de entrada de carga Tipo C y V8\n✅ Linterna\n🛡️ Garantía 72 horas, solo cubre la batería",
-    "etiqueta": "nuevo",
+    "etiqueta": "",
     "agotado": true,
     "domicilio_gratis": true,
+    "regalo_navideno": false,
     "imagen": "imagenes/Powerbank-Cargador-40usd.jpg",
     "fecha_agregado": "2026-10-07"
   },
@@ -406,9 +399,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
-    "imagen": "imagenes/Soporte-26-55-25usd.jpg",
-    "precio_original": "20",
-    "fecha_rebaja": "2026-10-17"
+    "imagen": "imagenes/Soporte-26-55-25usd.jpg"
   },
   {
     "id": "p_1783048291308",
@@ -557,9 +548,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
-    "imagen": "imagenes/Bocina-Bluetooth-10usd.jpg",
-    "precio_original": "10",
-    "fecha_rebaja": "2026-10-29"
+    "imagen": "imagenes/Bocina-Bluetooth-10usd.jpg"
   },
   {
     "id": "p_1783050034291",
@@ -572,9 +561,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
-    "imagen": "imagenes/Bocina-porta-15usd.jpg",
-    "precio_original": "15",
-    "fecha_rebaja": "2026-10-29"
+    "imagen": "imagenes/Bocina-porta-15usd.jpg"
   },
   {
     "id": "p_1783050105469",
@@ -661,9 +648,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
-    "imagen": "imagenes/Conectores-XT60i-F-5usd.jpg",
-    "precio_original": "5",
-    "fecha_rebaja": "2026-10-22"
+    "imagen": "imagenes/Conectores-XT60i-F-5usd.jpg"
   },
   {
     "id": "p_1784777255573",
@@ -676,9 +661,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
-    "imagen": "imagenes/Paquete-parejas-90usd.png",
-    "precio_original": "90",
-    "fecha_rebaja": "2026-10-22"
+    "imagen": "imagenes/Paquete-parejas-90usd.png"
   },
   {
     "id": "p_1784909392424",
@@ -753,8 +736,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Transfer-automatico-60usd.jpg",
-    "precio_original": "60",
-    "fecha_rebaja": "2026-10-18",
     "fecha_agregado": "2026-10-01"
   },
   {
@@ -796,8 +777,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Interruptor-cuchilla-12usd.jpg",
-    "precio_original": "20",
-    "fecha_rebaja": "2026-10-21",
     "fecha_agregado": "2026-10-17"
   },
   {
@@ -1029,10 +1008,8 @@
     "etiqueta": "",
     "agotado": false,
     "domicilio_gratis": true,
-    "regalo_navideno": true,
+    "regalo_navideno": false,
     "imagen": "imagenes/Controlador-Solar-130usd.jpg",
-    "precio_original": "85",
-    "fecha_rebaja": "2026-10-18",
     "fecha_agregado": "2026-09-30"
   },
   {
@@ -1059,9 +1036,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
-    "imagen": "imagenes/Powerbank-20000-26usd.jpg",
-    "precio_original": "26",
-    "fecha_rebaja": "2026-10-29"
+    "imagen": "imagenes/Powerbank-20000-26usd.jpg"
   },
   {
     "id": "p_1785685315713",
@@ -1074,9 +1049,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
-    "imagen": "imagenes/Powerbank-20000-21usd.jpg",
-    "precio_original": "22",
-    "fecha_rebaja": "2026-10-26"
+    "imagen": "imagenes/Powerbank-20000-21usd.jpg"
   },
   {
     "id": "p_1785685350674",
@@ -1124,8 +1097,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Maleta-instalar-35usd.jpg",
-    "precio_original": "35",
-    "fecha_rebaja": "2026-10-18",
     "fecha_agregado": "2026-10-01"
   },
   {
@@ -1150,9 +1121,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
-    "imagen": "imagenes/Paquete-Conectores-125usd.jpg",
-    "precio_original": "125",
-    "fecha_rebaja": "2026-10-22"
+    "imagen": "imagenes/Paquete-Conectores-125usd.jpg"
   },
   {
     "id": "p_1787021715301",
@@ -1186,7 +1155,7 @@
     "moneda": "USD",
     "descripcion": "✅Se puede configurar para 110V\n✅Corriente ajustable 1A a 80A\n✅Bajo Voltaje ajustable 80V a 210V\n✅Alto voltaje ajustable 130V a 300V\n✅Tiempo de retardo1-999S\n✅Ideal para las instalaciones de sistemas fotovoltaico o para quien quiere proteger toda la casa de los altos y bajos voltajes\n✅Por cantidad 5 unidades en 15 USD\n🛡️Garantía no tiene es nuevo",
     "etiqueta": "",
-    "agotado": false,
+    "agotado": true,
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Protector-voltaje-30usd-2.jpg",
@@ -1202,12 +1171,10 @@
     "moneda": "USD",
     "descripcion": "✅Se puede configurar para 110V\n✅Corriente ajustable 1A a 63A\n✅Bajo Voltaje ajustable 80V a 210V\n✅Alto voltaje ajustable 130V a 300V\n✅Tiempo de retardo1-999S\n✅Ideal para las instalaciones de sistemas fotovoltaico o para quien quiere proteger toda la casa de los altos y bajos voltajes\n✅Por cantidad 5 unidades en 15 USD\n🛡️Garantía no tiene es nuevo",
     "etiqueta": "",
-    "agotado": true,
+    "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Protector-voltaje-25usd-2.jpg",
-    "precio_original": "22",
-    "fecha_rebaja": "2026-10-02",
     "fecha_agregado": "2026-10-01"
   },
   {
@@ -1317,9 +1284,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
-    "imagen": "imagenes/Powerbank-20000-20usd.jpg",
-    "precio_original": "20",
-    "fecha_rebaja": "2026-10-18"
+    "imagen": "imagenes/Powerbank-20000-20usd.jpg"
   },
   {
     "id": "p_1787972699887",
@@ -1410,8 +1375,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Conector-MC4-15usd.jpg",
-    "precio_original": "10",
-    "fecha_rebaja": "2026-10-16",
     "fecha_agregado": "2026-10-01"
   },
   {
@@ -1501,8 +1464,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": true,
     "imagen": "imagenes/OLLA-ELECTRICA-45usd-2.jpg",
-    "precio_original": "45",
-    "fecha_rebaja": "2026-11-01",
     "fecha_agregado": "2026-10-01"
   },
   {
@@ -1517,8 +1478,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Rollo-Cable-130usd.jpg",
-    "precio_original": "120",
-    "fecha_rebaja": "2026-10-26",
     "fecha_agregado": "2026-10-04"
   },
   {
@@ -1531,10 +1490,8 @@
     "etiqueta": "",
     "agotado": false,
     "domicilio_gratis": true,
-    "regalo_navideno": true,
-    "imagen": "imagenes/Powerbank-60000-65usd.jpg",
-    "precio_original": "65",
-    "fecha_rebaja": "2026-10-27"
+    "regalo_navideno": false,
+    "imagen": "imagenes/Powerbank-60000-65usd.jpg"
   },
   {
     "id": "p_1788186271277",
@@ -1560,8 +1517,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Alicate-crimpado-18usd.jpg",
-    "precio_original": "18",
-    "fecha_rebaja": "2026-11-20",
     "fecha_agregado": "2026-10-29"
   },
   {
@@ -1599,9 +1554,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
-    "imagen": "imagenes/Powerbank-20000-26usd-2.jpg",
-    "precio_original": "26",
-    "fecha_rebaja": "2026-10-26"
+    "imagen": "imagenes/Powerbank-20000-26usd-2.jpg"
   },
   {
     "id": "p_1788187222438",
@@ -1615,8 +1568,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Transfer-automatico-55usd-2.jpg",
-    "precio_original": "55",
-    "fecha_rebaja": "2026-10-18",
     "fecha_agregado": "2026-10-01"
   },
   {
@@ -1717,7 +1668,7 @@
     "moneda": "USD",
     "descripcion": "✅Duración aproximada 5 horas\n🛡️Garantía no tiene es nuevo y se deja probado",
     "etiqueta": "",
-    "agotado": false,
+    "agotado": true,
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Audifonos-inalambricos-15usd-2.jpg",
@@ -1746,9 +1697,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
-    "imagen": "imagenes/Cable-electrico-2.9usd.jpg",
-    "precio_original": "2.8",
-    "fecha_rebaja": "2026-10-26"
+    "imagen": "imagenes/Cable-electrico-2.9usd.jpg"
   },
   {
     "id": "p_1788721008085",
@@ -1762,8 +1711,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Breaker-32A-12usd.jpg",
-    "precio_original": "20",
-    "fecha_rebaja": "2026-10-17",
     "fecha_agregado": "2026-10-17"
   },
   {
@@ -1773,7 +1720,7 @@
     "precio": "8",
     "moneda": "USD",
     "descripcion": "🛡️Garantía no tiene",
-    "etiqueta": "nuevo",
+    "etiqueta": "",
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
@@ -1791,9 +1738,7 @@
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
-    "imagen": "imagenes/Combo-Bateria-520usd.jpg",
-    "precio_original": "520",
-    "fecha_rebaja": "2026-10-18"
+    "imagen": "imagenes/Combo-Bateria-520usd.jpg"
   },
   {
     "id": "p_1790623092614",
@@ -1927,7 +1872,7 @@
     "moneda": "USD",
     "descripcion": "✅ Capacidad de 1024 Wh\n✅ Potencia de 1800 W y pico de 3600 W\n✅ Salida de electricidad de 110 V\n✅ Ideal para electrodomésticos básicos del hogar\n✅ Permite alimentar refrigeradores, TV, ventiladores, equipos portátiles y dispositivos USB\n🛡️ Garantía 15 días",
     "etiqueta": "",
-    "agotado": false,
+    "agotado": true,
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/EcoFlow-DELTA-650usd.jpg",
@@ -1989,7 +1934,7 @@
     "moneda": "USD",
     "descripcion": "✅ Capacidad de batería de 4096 Wh\n✅ Potencia continua de 4000 W y pico de 8000 W\n✅ Salidas AC de 120 V / 240 V\n✅ Entrada solar de hasta 2600 W\n✅ Batería LiFePO4 de larga vida útil\n✅ Expandible hasta 48 kWh\n✅ Carga rápida mediante AC + solar\n✅ Ideal para hogar, negocios, trabajo y emergencias\n🛡️ Garantía 15 días",
     "etiqueta": "",
-    "agotado": false,
+    "agotado": true,
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/EcoFlow-DELTA-2900usd.jpg",
@@ -2111,8 +2056,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Interruptor-cuchilla-24usd-2.jpg",
-    "precio_original": "20",
-    "fecha_rebaja": "2026-10-21",
     "fecha_agregado": "2026-10-07"
   },
   {
@@ -2143,8 +2086,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Bateria-128V-290usd-2.jpg",
-    "precio_original": "290",
-    "fecha_rebaja": "2026-10-18",
     "fecha_agregado": "2026-10-07"
   },
   {
@@ -2223,8 +2164,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Plumones-detectar-10usd.jpg",
-    "precio_original": "10",
-    "fecha_rebaja": "2026-10-26",
     "fecha_agregado": "2026-10-07"
   },
   {
@@ -2247,14 +2186,12 @@
     "nombre": "🔥Breaker DC2P-25A🔥",
     "precio": "13",
     "moneda": "USD",
-    "descripcion": "✅  Caja de 6 a 13 USD cada pieza\n🛡️Garantía no tiene",
+    "descripcion": "✅ Marca Q7\n✅  Caja de 6 a 13 USD cada pieza\n🛡️Garantía no tiene",
     "etiqueta": "",
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Breaker-DC2P-25A-18usd.jpg",
-    "precio_original": "15",
-    "fecha_rebaja": "2026-11-20",
     "fecha_agregado": "2026-10-17"
   },
   {
@@ -2269,8 +2206,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Transfer-automatico-60usd-2.jpg",
-    "precio_original": "50",
-    "fecha_rebaja": "2026-11-09",
     "fecha_agregado": "2026-10-17"
   },
   {
@@ -2308,9 +2243,10 @@
     "precio": "10",
     "moneda": "USD",
     "descripcion": "🛡️ Garantía no tiene",
-    "etiqueta": "nuevo",
+    "etiqueta": "",
     "agotado": false,
     "domicilio_gratis": true,
+    "regalo_navideno": false,
     "imagen": "imagenes/Extintor-Automatico-10usd.jpg",
     "fecha_agregado": "2026-10-17"
   },
@@ -2340,8 +2276,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Interruptor-cuchilla-18usd.jpg",
-    "precio_original": "18",
-    "fecha_rebaja": "2026-10-21",
     "fecha_agregado": "2026-10-17"
   },
   {
@@ -2369,8 +2303,6 @@
     "domicilio_gratis": true,
     "regalo_navideno": false,
     "imagen": "imagenes/Alarma-paneles-35usd.jpg",
-    "precio_original": "30",
-    "fecha_rebaja": "2026-10-26",
     "fecha_agregado": "2026-10-17"
   },
   {
@@ -2492,7 +2424,7 @@
     "precio": "8",
     "moneda": "USD",
     "descripcion": "🛡️Garantía no tiene",
-    "etiqueta": "nuevo",
+    "etiqueta": "",
     "agotado": false,
     "domicilio_gratis": true,
     "regalo_navideno": false,
@@ -2526,5 +2458,18 @@
     "regalo_navideno": false,
     "imagen": "imagenes/Pesa-plato-60usd-2.jpg",
     "fecha_agregado": "2026-11-23"
+  },
+  {
+    "id": "p_1795916297963",
+    "categoria": "electricidad",
+    "nombre": "🔥Breaker DC2P-25A🔥",
+    "precio": "13",
+    "moneda": "USD",
+    "descripcion": "✅ Marca SACO\n✅  Caja de 6 a 13 USD cada pieza\n🛡️Garantía no tiene",
+    "etiqueta": "",
+    "agotado": false,
+    "domicilio_gratis": true,
+    "regalo_navideno": false,
+    "imagen": ""
   }
 ]
